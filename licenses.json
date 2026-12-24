@@ -1,0 +1,14 @@
+{
+  "program": "alnashatrg11",
+  "updatedAt": "2026-12-24T04:08:40.848Z",
+  "activated": [],
+  "devices": {
+    "SCH-5919-E4E0": {
+      "status": "extend",
+      "days": 5,
+      "extendId": "ext_1798085321507",
+      "note": "عميل النشاط الطلابي الرقمي",
+      "updatedAt": "2026-12-24T04:08:40.848Z"
+    }
+  }
+}
