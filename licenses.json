@@ -1,15 +1,6 @@
 {
   "program": "alnashatrg11",
-  "updatedAt": "2026-12-24T04:09:44.592Z",
-  "activated": [
-    "SCH-5919-E4E0"
-  ],
-  "devices": {
-    "SCH-5919-E4E0": {
-      "status": "active",
-      "note": "أبو حمد",
-      "activatedAt": "2026-12-24T04:09:44.592Z",
-      "updatedAt": "2026-12-24T04:09:44.592Z"
-    }
-  }
+  "updatedAt": "2026-12-28T10:52:47.666Z",
+  "activated": [],
+  "devices": {}
 }
